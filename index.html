@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akanbi Quadri, AI engineer</title>
+<meta name="description" content="Akanbi Quadri is an AI engineer who collects data, trains models on it and builds the apps that use them.">
+<meta property="og:title" content="Akanbi Quadri, AI engineer">
+<meta property="og:description" content="AI tools built on data I collect myself.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/cloth/spiral.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#top"><img src="assets/cloth/spiral.webp" width="42" height="42" alt=""><span><b>Akanbi Quadri</b>AI engineer</span></a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#sentitrack">SentiTrack</a>
+    <a href="#projects">Projects</a>
+    <a href="#approach">How I work</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="mailto:akanbiquadritimi@gmail.com">Email me</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="pitch">
+    <h1>Akanbi Quadri</h1>
+    <p class="big">I build AI tools on data I collect myself.</p>
+    <p>I’m an AI engineer. My projects look at what Nigerians say about brands, what a dollar costs and how the country voted. I do the collecting, the modelling and the app on top.</p>
+    <p class="actions"><a class="btn" href="#sentitrack">See the projects</a><a class="btn quiet" href="https://github.com/Timileyhin-Quadri">GitHub</a></p>
+  </div>
+  <div class="hang">
+    <div class="line-up">
+    <svg class="rope" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q700 36 1000 20"/></svg>
+    <b class="peg" style="left:3%"></b><b class="peg" style="left:49%"></b><b class="peg" style="left:95%"></b>
+    <nav class="cloth" aria-label="Projects, as squares of cloth">
+      <a href="#sentitrack"><img src="assets/cloth/drum.webp" alt=""><span>SentiTrack</span></a>
+      <a href="#rates"><img src="assets/cloth/cowrie.webp" alt=""><span>Exchange rates</span></a>
+      <i><img src="assets/cloth/leaf.webp" alt=""></i>
+      <a href="#collector"><img src="assets/cloth/net.webp" alt=""><span>X collector</span></a>
+      <a href="#election"><img src="assets/cloth/thumb.webp" alt=""><span>2023 election</span></a>
+      <i><img src="assets/cloth/moon.webp" alt=""></i>
+      <a href="#churn"><img src="assets/cloth/feet.webp" alt=""><span>Customer churn</span></a>
+      <a href="#profiles"><img src="assets/cloth/mask.webp" alt=""><span>Profile search</span></a>
+      <a href="#social"><img src="assets/cloth/people.webp" alt=""><span>Social API</span></a>
+      <a href="#names"><img src="assets/cloth/gourd.webp" alt=""><span>Name classifier</span></a>
+      <a href="#retrieval"><img src="assets/cloth/scale.webp" alt=""><span>Retrieval tests</span></a>
+      <a href="#weather"><img src="assets/cloth/rain.webp" alt=""><span>Weather agent</span></a>
+    </nav>
+    <p class="hint">Patterned after adire, Nigeria’s hand-dyed cloth. Pick a picture to open its project.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+<section class="band about" id="about">
+  <h2>I came to AI through data</h2>
+  <div>
+    <p class="lede">I started by collecting data from sites with no easy export, cleaning it and training models on it.</p>
+    <p>That still shapes how I build. A language model is one part of the system. The rest is knowing where the data came from and what to do when the answer isn’t there.</p>
+    <p>SentiTrack brings those together. It collects posts about a brand, sorts them with a language model and shows what needs fixing.</p>
+  </div>
+  <dl>
+    <div><dt>Assistants</dt><dd>Azure OpenAI, LangChain, LangGraph, retrieval, Azure AI Search, Qdrant, guardrails, evaluation</dd></div>
+    <div><dt>Services</dt><dd>Python, FastAPI, Celery, Redis, PostgreSQL, MySQL, Cosmos DB, React, TypeScript</dd></div>
+    <div><dt>Data</dt><dd>Playwright, Scrapy, pandas, scikit-learn, XGBoost, MLflow, SQL</dd></div>
+    <div><dt>Running it</dt><dd>Docker, Kubernetes, Azure, GitHub Actions, Nginx</dd></div>
+  </dl>
+</section>
+
+<section class="band case tint" id="sentitrack">
+  <header>
+    <img src="assets/cloth/drum.webp" width="480" height="480" alt="">
+    <div><h2>SentiTrack</h2><p class="lede">What Nigerians are saying about a brand on X, sorted into what’s going well and what needs fixing.</p><p class="stack">React, TypeScript, FastAPI, Playwright, Azure OpenAI, Supabase, Docker, GitHub Actions</p><p class="actions"><a class="btn" href="http://4.222.217.226">Open the app</a><a class="btn quiet" href="https://github.com/Timileyhin-Quadri/AI-Powered-Sentiment-Analyser-">Read the code</a></p></div>
+    <ul class="facts"><li><b>11 kinds</b> of complaint, drawn from local services</li><li><b>Deployed</b> to Azure on every push</li><li><b>Built alone,</b> from collector to interface</li></ul>
+  </header>
+  <figure class="shot"><img src="assets/sentitrack.webp" width="2040" height="1275" alt="SentiTrack dashboard with total, positive and negative mention counts, a brand health score and a weekly sentiment chart" loading="lazy"><figcaption class="stack">The dashboard with its built-in sample data</figcaption></figure>
+  <details>
+    <summary>Read the full story</summary>
+    <div class="story">
+      <section><h3>The problem</h3><p>General sentiment tools don’t know what a failed USSD transfer or a debit without a reversal means to the person posting about it.</p></section>
+      <section><h3>The limits</h3><p>X’s official data access is expensive, pages load slowly, and nobody waits minutes for a dashboard.</p></section>
+      <section><h3>What I did</h3><ul><li>Wrote a browser-based collector that gathers posts once and feeds every view from that single pass.</li><li>Defined 11 complaint categories for banking, telecoms, delivery and retail.</li><li>Added competitor comparison and a written diagnosis of the main issues.</li><li>Stored results in PostgreSQL so repeat searches come back quickly.</li></ul></section>
+      <section><h3>Where it stands</h3><p>Live, with a guest mode. If X blocks collection, the app falls back to generated example posts.</p></section>
+    </div>
+  </details>
+</section>
+
+<section class="band data" id="rates">
+  <div class="data-head">
+    <img src="assets/cloth/cowrie.webp" width="480" height="480" alt="">
+    <h2>A dollar cost ₦112 in 2001 and ₦1,354 in February 2026</h2>
+    <p>Cowries were money here once. For the modern kind, I collected 60,202 daily rates from the Central Bank of Nigeria by reading the endpoint behind its website. This is the US dollar’s central rate. <a href="https://github.com/Timileyhin-Quadri/CBN-EXCHANGE-RATE-">See the scraper</a></p>
+  </div>
+  <figure class="chart" role="img" aria-label="Line chart of naira per US dollar, December 2001 to February 2026. It rises slowly from 112 to about 460 by early June 2023, then steeply to a peak of 1,688 in November 2024, ending at 1,354.">
+    <svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><polyline points="1.0,375.0 3.4,374.9 6.9,374.7 10.1,374.4 13.2,374.3 17.0,374.3 20.5,374.2 23.7,373.4 27.4,372.1 30.8,372.1 34.3,372.1 37.8,371.9 41.1,371.9 44.7,371.9 48.2,371.8 51.4,371.9 54.9,371.8 58.3,371.8 61.7,371.7 65.2,371.7 68.7,371.7 72.0,371.6 75.6,371.6 79.1,370.7 82.3,369.4 86.0,369.7 89.4,370.0 92.6,370.1 96.3,370.4 99.7,370.5 103.2,370.6 106.6,370.6 109.8,370.6 113.6,370.6 117.0,370.6 120.3,370.6 123.8,370.6 127.4,370.6 130.9,370.6 134.1,370.6 137.6,370.6 140.9,370.6 144.5,370.6 147.9,370.6 151.2,370.6 154.9,371.3 158.3,371.3 161.8,371.3 165.2,371.4 168.6,371.4 172.2,371.4 175.4,371.7 178.9,371.8 182.1,371.8 185.8,371.8 189.2,371.9 192.7,371.9 196.2,371.9 199.5,371.9 203.1,371.9 206.5,371.9 209.8,371.9 213.6,371.9 216.7,371.9 220.0,371.9 223.6,372.0 227.1,372.1 230.4,372.1 234.0,372.1 237.6,372.3 240.7,372.5 244.5,373.0 247.8,374.0 251.4,374.2 254.9,374.2 258.1,374.2 261.7,374.2 265.1,374.2 268.4,374.2 272.0,374.2 275.5,374.2 278.7,374.2 281.9,374.2 285.9,374.2 289.0,374.2 292.8,370.9 296.2,368.0 299.3,367.7 303.0,367.7 306.4,367.7 309.5,367.5 313.3,367.5 316.8,366.8 320.3,366.6 323.7,367.4 327.1,367.0 330.6,367.2 334.1,367.2 337.4,367.0 340.4,367.1 344.3,367.2 347.7,367.1 350.8,367.0 354.6,367.1 358.0,367.1 361.6,366.9 365.0,366.8 368.3,367.1 371.9,367.1 375.4,367.0 378.9,366.7 382.1,366.7 385.6,366.4 388.9,366.1 392.5,366.0 395.9,366.4 399.2,366.7 402.7,366.2 406.3,365.8 409.8,366.7 413.2,365.4 416.6,365.3 420.2,365.2 423.5,365.5 426.9,365.4 430.4,365.5 433.8,365.5 437.2,365.5 440.8,365.5 444.3,365.5 447.5,365.5 451.2,365.5 454.6,365.5 458.1,365.5 461.6,365.5 464.8,365.5 468.0,365.5 471.7,365.5 475.2,365.5 478.4,365.5 482.1,365.5 485.5,365.5 489.0,365.5 492.5,365.5 495.8,365.5 499.4,365.5 502.9,365.5 506.1,365.5 509.6,365.5 513.0,365.5 516.4,365.5 519.9,365.5 523.4,365.5 526.7,365.5 530.3,365.5 533.8,365.5 537.0,363.4 540.7,362.8 544.1,362.8 547.3,356.1 550.9,356.3 554.3,356.3 557.5,356.3 561.2,356.3 564.7,356.3 568.2,356.3 571.6,356.3 575.0,356.3 578.5,356.3 582.1,356.3 585.3,356.3 588.8,356.3 592.3,356.3 595.6,356.3 599.3,356.3 602.6,337.2 605.9,330.6 609.7,332.1 613.1,332.3 616.6,332.3 620.0,332.3 623.4,332.3 627.0,332.3 630.1,332.2 633.7,332.0 636.8,332.1 640.6,332.2 644.0,332.1 647.5,332.2 651.0,332.1 654.3,332.2 657.9,332.2 661.3,332.1 664.6,332.1 668.3,332.2 671.5,332.1 674.7,332.2 678.4,332.2 681.9,332.1 685.2,332.2 688.8,332.1 692.3,332.1 695.5,332.0 699.2,332.0 702.6,331.9 706.1,331.9 709.6,331.9 712.8,331.9 716.0,331.9 719.7,331.9 723.1,331.9 726.3,331.9 730.1,331.9 733.5,331.9 737.0,331.9 740.5,331.9 743.8,331.9 747.3,331.9 750.9,331.9 754.1,331.9 757.7,319.9 761.1,319.9 764.4,319.9 768.0,319.9 771.3,319.9 775.0,315.7 778.4,315.7 781.8,315.7 785.3,315.7 788.8,315.7 792.1,315.7 795.3,315.7 799.0,315.7 802.4,315.7 805.9,309.0 809.3,309.0 812.7,309.0 816.3,308.9 819.7,308.8 823.0,308.8 826.6,308.7 830.1,308.2 833.6,307.7 836.8,307.5 840.2,307.6 843.6,307.7 847.2,307.7 850.6,307.8 853.9,307.6 857.6,305.9 860.9,303.9 864.5,302.6 867.9,301.4 871.3,300.3 874.9,297.6 878.1,297.7 881.6,297.7 884.8,297.7 888.5,297.5 891.9,228.8 895.4,231.7 898.9,231.8 902.2,229.2 905.8,216.7 909.2,190.6 912.5,200.1 916.3,98.5 919.5,56.9 922.7,104.4 926.4,104.5 929.9,70.4 933.1,73.3 936.8,42.0 940.2,45.3 943.8,44.2 947.3,28.9 950.5,30.4 954.2,58.8 957.7,71.6 960.8,68.4 964.0,58.6 967.7,45.3 971.1,47.6 974.6,60.2 978.2,59.3 981.4,59.8 985.1,72.3 988.6,84.2 991.7,78.6 995.5,81.1 998.9,92.0 1000.0,99.2"/></svg>
+    <span class="mark" style="left:89%;top:54%"><b>June 2023</b>₦463 to ₦632 in five days</span>
+    <span class="mark" style="left:90.6%;top:7%"><b>₦1,688</b>November 2024</span>
+    <div class="years" aria-hidden="true"><i style="left:12.75%">2005</i><i style="left:33.42%">2010</i><i style="left:54.09%">2015</i><i style="left:74.75%">2020</i><i style="left:95.43%">2025</i></div>
+  </figure>
+</section>
+
+<section class="band projects" id="projects">
+  <h2>More projects</h2>
+  <ul>
+    <li id="election"><img src="assets/cloth/thumb.webp" alt="" loading="lazy"><h3>2023 election results</h3><p>First place in all 36 states and the FCT, read from an explorer with no public API. LP, PDP and APC took 12 each; NNPP took one.</p><p class="stack">Python, Livewire</p></li>
+    <li id="collector"><img src="assets/cloth/net.webp" alt="" loading="lazy"><h3>X research collector</h3><p>Saves posts to a spreadsheet as it scrolls, skips duplicates and resumes where it stopped. The guide is written for people who don’t code.</p><p class="stack">Python, Playwright</p><a href="https://github.com/Timileyhin-Quadri/X-Scrapper">X collector code</a></li>
+    <li id="churn"><img src="assets/cloth/feet.webp" alt="" loading="lazy"><h3>Which bank customers leave</h3><p>Four models compared on 28,382 customers. Random forest did best, with a ROC AUC of 0.84 on held-out data.</p><p class="stack">scikit-learn, XGBoost, MLflow, FastAPI</p><a href="https://github.com/Timileyhin-Quadri/Churn-Prediction-Poc">Churn model code</a></li>
+    <li id="profiles"><img src="assets/cloth/mask.webp" alt="" loading="lazy"><h3>Profile search</h3><p>Type “young males from Nigeria” and a rule-based parser turns it into filters over 2,026 profiles. No language model needed.</p><p class="stack">FastAPI, SQLAlchemy, SQLite</p><a href="https://github.com/Timileyhin-Quadri/stage-2">Profile search code</a></li>
+    <li id="social"><img src="assets/cloth/people.webp" alt="" loading="lazy"><h3>Social media API</h3><p>Accounts, posts and votes, with token sign-in, ownership checks and database migrations.</p><p class="stack">FastAPI, PostgreSQL, Alembic, Docker</p><a href="https://github.com/Timileyhin-Quadri/Python-API-Development-">Social API code</a></li>
+    <li id="retrieval"><img src="assets/cloth/scale.webp" alt="" loading="lazy"><h3>Weighing retrieval</h3><p>Course notebooks that score answers from three GPT models against a ground-truth set.</p><p class="stack">Jupyter, Qdrant, OpenAI</p><a href="https://github.com/Timileyhin-Quadri/LLM_RAG">Retrieval notebooks</a></li>
+    <li id="names"><img src="assets/cloth/gourd.webp" alt="" loading="lazy"><h3>Name classifier</h3><p>Wraps a public prediction service, adds a rule for when to trust the result, and records every request.</p><p class="stack">FastAPI, SQLite</p><a href="https://github.com/Timileyhin-Quadri/Stage-Zero-Assessment">Name classifier code</a></li>
+    <li id="weather"><img src="assets/cloth/rain.webp" alt="" loading="lazy"><h3>Weather and wardrobe agent</h3><p>A small agent that must check the real weather in your city before it tells you what to wear.</p><p class="stack">LangGraph, Azure OpenAI</p></li>
+  </ul>
+</section>
+
+<section class="band approach" id="approach">
+  <h2>How I work</h2>
+  <ul>
+    <li><h3>Look behind the page first</h3><p>The Central Bank’s site loads its rates from an endpoint, so I read that instead of scraping the page.</p></li>
+    <li><h3>Use rules when rules will do</h3><p>Profile search understands plain English with a small parser. It needs no language model.</p></li>
+    <li><h3>Save as you go</h3><p>The X collector writes each post to a spreadsheet as it scrolls, so a crash doesn’t mean starting again.</p></li>
+    <li><h3>Test on data the model hasn’t seen</h3><p>The churn score comes from customers kept out of training.</p></li>
+  </ul>
+</section>
+
+<section class="band contact" id="contact">
+  <h2>Tell me what you’re building</h2>
+  <p class="lede">If the data you need is hard to get or hard to read, I’d like to hear about it.</p>
+  <p class="actions"><a class="btn" href="mailto:akanbiquadritimi@gmail.com">akanbiquadritimi@gmail.com</a><button class="btn quiet" id="copy" type="button">Copy address</button></p>
+</section>
+</main>
+
+<div class="hem" aria-hidden="true"></div>
+<footer class="band foot">
+  <p class="sign">Akanbi Quadri</p>
+  <p><a href="https://github.com/Timileyhin-Quadri">GitHub</a><a href="mailto:akanbiquadritimi@gmail.com">Email</a><a href="#top">Back to top</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
