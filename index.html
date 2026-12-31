@@ -64,7 +64,7 @@
   <div>
     <p class="lede">Before I worked on assistants I was collecting data from sites with no easy export, cleaning it and training models on it.</p>
     <p>That still shapes how I build. A language model is one part of the system. The rest is knowing where the data came from, who may see it, and what to do when the answer isn’t there.</p>
-    <p>For the past six months I’ve worked mainly on assistants for HR and for meetings. Outside those I built SentiTrack, which reads how Nigerians talk about brands online.</p>
+    <p>I work mainly on assistants for HR and for meetings. Outside those I built SentiTrack, which reads how Nigerians talk about brands online.</p>
   </div>
   <dl>
     <div><dt>Assistants</dt><dd>Azure OpenAI, LangChain, LangGraph, retrieval, Azure AI Search, Qdrant, guardrails, evaluation</dd></div>
@@ -75,13 +75,13 @@
 </section>
 
 <section class="work" id="work">
-  <div class="band head"><h2>Case studies</h2><p class="lede">Three systems from the second half of 2026. Open any of them for the problem, the limits and what I did.</p></div>
+  <div class="band head"><h2>Case studies</h2><p class="lede">Open any of these for the problem, the limits and what I did.</p></div>
 
   <article class="band case" id="hcmatrix">
     <header>
       <img src="assets/cloth/key.webp" width="480" height="480" alt="">
       <div><h3>HCMatrix assistant</h3><p class="lede">Employees ask HR questions in plain English. The answer comes from their company’s records or its policies, and depends on who they are.</p><p class="stack">Python, FastAPI, LangChain, Azure OpenAI, MySQL, Cosmos DB, Kubernetes</p></div>
-      <ul class="facts"><li><b>4 levels</b> of reach: self, team, department, company</li><li><b>Every query</b> is checked by code before it runs</li><li><b>Since June</b> 2026, on a private company team</li></ul>
+      <ul class="facts"><li><b>4 levels</b> of reach: self, team, department, company</li><li><b>Every query</b> is checked by code before it runs</li><li><b>Team project,</b> with private code</li></ul>
     </header>
 
     <figure class="file">
@@ -116,7 +116,7 @@
         <section><h4>The problem</h4><p>HR records hold salaries, leave and emergency contacts. A language model that can query them will try to answer whoever asks, however they ask.</p></section>
         <section><h4>The limits</h4><p>Many companies share one system, and no one may ever see across. The assistant was already running when I joined, so changes had to fit around live use.</p></section>
         <section><h4>What I did</h4><ul><li>Built role-based access: a person’s role is read from the HR database and sets how far they can see.</li><li>Added a check on every SQL query the model writes. It must be read-only, stay inside one company and name only people the asker can see.</li><li>Screened for attempts to talk the model around its rules, before any data is touched.</li><li>Gave it memory of the conversation, and caching so repeat lookups are quicker.</li><li>Stopped it inventing answers when a search comes back empty.</li></ul></section>
-        <section><h4>Where it stands</h4><p>My most recent changes were merged in December 2026. The code is private to the company.</p></section>
+        <section><h4>Where it stands</h4><p>My changes are merged. The code is private to the company.</p></section>
       </div>
     </details>
   </article>
@@ -194,18 +194,6 @@
     <li><h3>Private words stay private</h3><p>I trace how an answer was made without keeping what was asked in the logs.</p></li>
     <li><h3>Use rules when rules will do</h3><p>Profile search understands plain English with a small parser. It needs no language model.</p></li>
   </ul>
-</section>
-
-<section class="band months">
-  <h2>July to December 2026</h2>
-  <ol>
-    <li><h3>July</h3><p>HCMatrix starts remembering the conversation.</p></li>
-    <li><h3>August</h3><p>HCMatrix gets role-based access, caching and guardrails.</p></li>
-    <li><h3>September</h3><p>X collector released. HCMatrix declines off-topic questions.</p></li>
-    <li><h3>October</h3><p>SentiTrack rebuilt and deployed to Azure.</p></li>
-    <li><h3>November</h3><p>Atlas connects to live account data and masks stored chats.</p></li>
-    <li><h3>December</h3><p>Atlas cites the speaker and the meeting.</p></li>
-  </ol>
 </section>
 
 <section class="band contact" id="contact">

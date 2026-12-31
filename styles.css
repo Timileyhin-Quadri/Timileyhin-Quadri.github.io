@@ -132,7 +132,6 @@ summary:hover { color: var(--ink); }
 .shot { display: grid; gap: 12px; }
 .shot img { border: 1px solid var(--rule); border-radius: 6px; width: 100%; }
 
-
 /* Exchange rates */
 .data { background: var(--field); }
 .data-head { display: grid; grid-template-columns: clamp(110px, 12vw, 170px) minmax(0, 6fr) minmax(0, 5fr); gap: 20px clamp(24px, 3.5vw, 52px); align-items: center; }
@@ -154,10 +153,6 @@ summary:hover { color: var(--ink); }
 .approach ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px clamp(36px, 7vw, 110px); margin-top: 48px; }
 .approach h3 { font-size: clamp(27px, 2.7vw, 38px); margin-bottom: 10px; }
 .approach p { max-width: 46ch; }
-
-.months ol { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px 24px; margin-top: 40px; }
-.months h3 { font-size: 23px; padding-bottom: 8px; margin-bottom: 10px; border-bottom: 3px solid var(--deep); }
-.months p { font-size: 16px; line-height: 1.45; }
 
 .contact { background: var(--field); display: grid; gap: 22px; justify-items: start; }
 .contact h2 { font-size: clamp(42px, 6.4vw, 92px); color: var(--deep); }
@@ -182,7 +177,6 @@ summary:hover { color: var(--ink); }
   .sheet { grid-template-columns: minmax(0, 1fr); }
   .line li { padding-inline: 10px; }
   #verdict { min-height: 3.7em; padding-top: 8px; }
-  .months ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
   .menu { display: block; }
@@ -208,7 +202,6 @@ summary:hover { color: var(--ink); }
   .line { grid-template-columns: minmax(0, 1fr); }
   .line li { padding: 11px 16px; }
   .approach ul { grid-template-columns: minmax(0, 1fr); }
-  .months ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .projects ul { gap: 40px 18px; }
   .projects h3 { font-size: 21px; }
   .projects li { font-size: 15px; }
