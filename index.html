@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akanbi Quadri, AI engineer</title>
-<meta name="description" content="Akanbi Quadri is an AI engineer who collects data, trains models on it and builds the apps that use them.">
+<meta name="description" content="Akanbi Quadri is an AI engineer who builds assistants over private data: HR records and meeting transcripts.">
 <meta property="og:title" content="Akanbi Quadri, AI engineer">
-<meta property="og:description" content="AI tools built on data I collect myself.">
+<meta property="og:description" content="AI assistants that know who’s asking, and the data work behind them.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/cloth/spiral.webp" type="image/webp">
@@ -20,7 +20,7 @@
   <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
     <a href="#about">About</a>
-    <a href="#sentitrack">SentiTrack</a>
+    <a href="#work">Case studies</a>
     <a href="#projects">Projects</a>
     <a href="#approach">How I work</a>
     <a href="#contact">Contact</a>
@@ -31,26 +31,26 @@
 <section class="hero">
   <div class="pitch">
     <h1>Akanbi Quadri</h1>
-    <p class="big">I build AI tools on data I collect myself.</p>
-    <p>I’m an AI engineer. My projects look at what Nigerians say about brands, what a dollar costs and how the country voted. I do the collecting, the modelling and the app on top.</p>
-    <p class="actions"><a class="btn" href="#sentitrack">See the projects</a><a class="btn quiet" href="https://github.com/Timileyhin-Quadri">GitHub</a></p>
+    <p class="big">I build AI assistants that know who’s asking.</p>
+    <p>I’m an AI engineer. People use my work to ask questions of HR records and meetings, and each person gets only the answers they’re allowed to have.</p>
+    <p class="actions"><a class="btn" href="#work">Read the case studies</a><a class="btn quiet" href="https://github.com/Timileyhin-Quadri">GitHub</a></p>
   </div>
   <div class="hang">
     <div class="line-up">
     <svg class="rope" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0Q700 36 1000 20"/></svg>
     <b class="peg" style="left:3%"></b><b class="peg" style="left:49%"></b><b class="peg" style="left:95%"></b>
     <nav class="cloth" aria-label="Projects, as squares of cloth">
+      <a href="#hcmatrix"><img src="assets/cloth/key.webp" alt=""><span>HCMatrix assistant</span></a>
+      <a href="#atlas"><img src="assets/cloth/mic.webp" alt=""><span>Atlas for Acumeet</span></a>
       <a href="#sentitrack"><img src="assets/cloth/drum.webp" alt=""><span>SentiTrack</span></a>
-      <a href="#rates"><img src="assets/cloth/cowrie.webp" alt=""><span>Exchange rates</span></a>
-      <i><img src="assets/cloth/leaf.webp" alt=""></i>
-      <a href="#collector"><img src="assets/cloth/net.webp" alt=""><span>X collector</span></a>
       <a href="#election"><img src="assets/cloth/thumb.webp" alt=""><span>2023 election</span></a>
-      <i><img src="assets/cloth/moon.webp" alt=""></i>
-      <a href="#churn"><img src="assets/cloth/feet.webp" alt=""><span>Customer churn</span></a>
+      <a href="#rates"><img src="assets/cloth/cowrie.webp" alt=""><span>Exchange rates</span></a>
       <a href="#profiles"><img src="assets/cloth/mask.webp" alt=""><span>Profile search</span></a>
+      <a href="#collector"><img src="assets/cloth/net.webp" alt=""><span>X collector</span></a>
+      <a href="#churn"><img src="assets/cloth/feet.webp" alt=""><span>Customer churn</span></a>
       <a href="#social"><img src="assets/cloth/people.webp" alt=""><span>Social API</span></a>
-      <a href="#names"><img src="assets/cloth/gourd.webp" alt=""><span>Name classifier</span></a>
       <a href="#retrieval"><img src="assets/cloth/scale.webp" alt=""><span>Retrieval tests</span></a>
+      <a href="#names"><img src="assets/cloth/gourd.webp" alt=""><span>Name classifier</span></a>
       <a href="#weather"><img src="assets/cloth/rain.webp" alt=""><span>Weather agent</span></a>
     </nav>
     <p class="hint">Patterned after adire, Nigeria’s hand-dyed cloth. Pick a picture to open its project.</p>
@@ -62,9 +62,9 @@
 <section class="band about" id="about">
   <h2>I came to AI through data</h2>
   <div>
-    <p class="lede">I started by collecting data from sites with no easy export, cleaning it and training models on it.</p>
-    <p>That still shapes how I build. A language model is one part of the system. The rest is knowing where the data came from and what to do when the answer isn’t there.</p>
-    <p>SentiTrack brings those together. It collects posts about a brand, sorts them with a language model and shows what needs fixing.</p>
+    <p class="lede">Before I worked on assistants I was collecting data from sites with no easy export, cleaning it and training models on it.</p>
+    <p>That still shapes how I build. A language model is one part of the system. The rest is knowing where the data came from, who may see it, and what to do when the answer isn’t there.</p>
+    <p>For the past six months I’ve worked mainly on assistants for HR and for meetings. Outside those I built SentiTrack, which reads how Nigerians talk about brands online.</p>
   </div>
   <dl>
     <div><dt>Assistants</dt><dd>Azure OpenAI, LangChain, LangGraph, retrieval, Azure AI Search, Qdrant, guardrails, evaluation</dd></div>
@@ -74,22 +74,88 @@
   </dl>
 </section>
 
-<section class="band case tint" id="sentitrack">
-  <header>
-    <img src="assets/cloth/drum.webp" width="480" height="480" alt="">
-    <div><h2>SentiTrack</h2><p class="lede">What Nigerians are saying about a brand on X, sorted into what’s going well and what needs fixing.</p><p class="stack">React, TypeScript, FastAPI, Playwright, Azure OpenAI, Supabase, Docker, GitHub Actions</p><p class="actions"><a class="btn" href="http://4.222.217.226">Open the app</a><a class="btn quiet" href="https://github.com/Timileyhin-Quadri/AI-Powered-Sentiment-Analyser-">Read the code</a></p></div>
-    <ul class="facts"><li><b>11 kinds</b> of complaint, drawn from local services</li><li><b>Deployed</b> to Azure on every push</li><li><b>Built alone,</b> from collector to interface</li></ul>
-  </header>
-  <figure class="shot"><img src="assets/sentitrack.webp" width="2040" height="1275" alt="SentiTrack dashboard with total, positive and negative mention counts, a brand health score and a weekly sentiment chart" loading="lazy"><figcaption class="stack">The dashboard with its built-in sample data</figcaption></figure>
-  <details>
-    <summary>Read the full story</summary>
-    <div class="story">
-      <section><h3>The problem</h3><p>General sentiment tools don’t know what a failed USSD transfer or a debit without a reversal means to the person posting about it.</p></section>
-      <section><h3>The limits</h3><p>X’s official data access is expensive, pages load slowly, and nobody waits minutes for a dashboard.</p></section>
-      <section><h3>What I did</h3><ul><li>Wrote a browser-based collector that gathers posts once and feeds every view from that single pass.</li><li>Defined 11 complaint categories for banking, telecoms, delivery and retail.</li><li>Added competitor comparison and a written diagnosis of the main issues.</li><li>Stored results in PostgreSQL so repeat searches come back quickly.</li></ul></section>
-      <section><h3>Where it stands</h3><p>Live, with a guest mode. If X blocks collection, the app falls back to generated example posts.</p></section>
-    </div>
-  </details>
+<section class="work" id="work">
+  <div class="band head"><h2>Case studies</h2><p class="lede">Three systems from the second half of 2026. Open any of them for the problem, the limits and what I did.</p></div>
+
+  <article class="band case" id="hcmatrix">
+    <header>
+      <img src="assets/cloth/key.webp" width="480" height="480" alt="">
+      <div><h3>HCMatrix assistant</h3><p class="lede">Employees ask HR questions in plain English. The answer comes from their company’s records or its policies, and depends on who they are.</p><p class="stack">Python, FastAPI, LangChain, Azure OpenAI, MySQL, Cosmos DB, Kubernetes</p></div>
+      <ul class="facts"><li><b>4 levels</b> of reach: self, team, department, company</li><li><b>Every query</b> is checked by code before it runs</li><li><b>Since June</b> 2026, on a private company team</li></ul>
+    </header>
+
+    <figure class="file">
+      <fieldset class="tabs">
+        <legend>Try it: open the staff file as</legend>
+        <label><input type="radio" name="role" value="employee"><span>Employee</span></label>
+        <label><input type="radio" name="role" value="manager" checked><span>Manager</span></label>
+        <label><input type="radio" name="role" value="head"><span>Dept head</span></label>
+        <label><input type="radio" name="role" value="admin"><span>Admin</span></label>
+      </fieldset>
+      <div class="sheet">
+        <table>
+          <caption class="sr">Sample staff file. Leave and salary are hidden or shown depending on the role selected.</caption>
+          <thead><tr><th scope="col">Name</th><th scope="col">Department</th><th scope="col">Leave left</th><th scope="col">Salary</th></tr></thead>
+          <tbody id="staff">
+            <tr data-id="ngozi"><th scope="row">Ngozi Eze</th><td>Finance</td><td data-f="leave">11 days</td><td data-f="pay">₦980,000</td></tr>
+            <tr data-id="tunde"><th scope="row">Tunde Bello</th><td>Finance</td><td data-f="leave">6 days</td><td data-f="pay">₦640,000</td></tr>
+            <tr data-id="amara"><th scope="row">Amara Obi</th><td>Finance</td><td data-f="leave">14 days</td><td data-f="pay">₦410,000</td></tr>
+            <tr data-id="kelechi"><th scope="row">Kelechi Udo</th><td>Finance</td><td data-f="leave">9 days</td><td data-f="pay">₦395,000</td></tr>
+            <tr data-id="femi"><th scope="row">Femi Ade</th><td>Finance</td><td data-f="leave">3 days</td><td data-f="pay">₦520,000</td></tr>
+            <tr data-id="ibrahim"><th scope="row">Ibrahim Sani</th><td>Sales</td><td data-f="leave">17 days</td><td data-f="pay">₦450,000</td></tr>
+            <tr data-id="zainab"><th scope="row">Zainab Musa</th><td>People</td><td data-f="leave">8 days</td><td data-f="pay">₦720,000</td></tr>
+          </tbody>
+        </table>
+        <div class="says"><p id="verdict" aria-live="polite">Tunde Bello manages Amara and Kelechi, so their leave is visible. Their salaries are not.</p><p class="stack">Invented people, real rules.</p></div>
+      </div>
+    </figure>
+
+    <details>
+      <summary>Read the full story</summary>
+      <div class="story">
+        <section><h4>The problem</h4><p>HR records hold salaries, leave and emergency contacts. A language model that can query them will try to answer whoever asks, however they ask.</p></section>
+        <section><h4>The limits</h4><p>Many companies share one system, and no one may ever see across. The assistant was already running when I joined, so changes had to fit around live use.</p></section>
+        <section><h4>What I did</h4><ul><li>Built role-based access: a person’s role is read from the HR database and sets how far they can see.</li><li>Added a check on every SQL query the model writes. It must be read-only, stay inside one company and name only people the asker can see.</li><li>Screened for attempts to talk the model around its rules, before any data is touched.</li><li>Gave it memory of the conversation, and caching so repeat lookups are quicker.</li><li>Stopped it inventing answers when a search comes back empty.</li></ul></section>
+        <section><h4>Where it stands</h4><p>My most recent changes were merged in December 2026. The code is private to the company.</p></section>
+      </div>
+    </details>
+  </article>
+
+  <article class="band case tint" id="atlas">
+    <header>
+      <img src="assets/cloth/mic.webp" width="480" height="480" alt="">
+      <div><h3>Atlas, the assistant inside Acumeet</h3><p class="lede">Acumeet joins calls, records and transcribes them. Atlas is where people ask what was said, who said it and what comes next.</p><p class="stack">Python, FastAPI, Celery, Redis, Azure AI Search, Azure OpenAI, Kubernetes</p></div>
+      <ul class="facts"><li><b>3 platforms:</b> Google Meet, Teams and Zoom</li><li><b>Read-only</b> access to live account data</li><li><b>No chat text</b> in the logs, ever</li></ul>
+    </header>
+    <ol class="line" aria-label="How a meeting moves through Acumeet"><li>Join</li><li>Record</li><li>Transcribe</li><li>Analyse</li><li>Index</li><li class="mine">Ask Atlas <small>my part</small></li></ol>
+    <details>
+      <summary>Read the full story</summary>
+      <div class="story">
+        <section><h4>The problem</h4><p>A transcript is long and nobody rereads it. People want one answer, and they want to know who said it.</p></section>
+        <section><h4>The limits</h4><p>Meetings are confidential. Atlas needs live account data without broad access to it, and engineers must be able to fix a bad answer without reading the chat.</p></section>
+        <section><h4>What I did</h4><ul><li>Indexed transcripts by utterance, so answers can cite the speaker and the meeting.</li><li>Connected Atlas to schedules and usage through signed, expiring grants and a fixed list of read-only routes.</li><li>Stored only masked copies of chats, plus a trace of how each reply was made and a command-line tool to inspect it.</li><li>Extended deletion so that it clears every store and leaves a receipt with none of the content.</li><li>Added cards for upcoming meetings, decisions and usage.</li></ul></section>
+        <section><h4>Where it stands</h4><p>In active development with a team. The code is private to the company.</p></section>
+      </div>
+    </details>
+  </article>
+
+  <article class="band case" id="sentitrack">
+    <header>
+      <img src="assets/cloth/drum.webp" width="480" height="480" alt="">
+      <div><h3>SentiTrack</h3><p class="lede">What Nigerians are saying about a brand on X, sorted into what’s going well and what needs fixing.</p><p class="stack">React, TypeScript, FastAPI, Playwright, Azure OpenAI, Supabase, Docker, GitHub Actions</p><p class="actions"><a class="btn" href="http://4.222.217.226">Open the app</a><a class="btn quiet" href="https://github.com/Timileyhin-Quadri/AI-Powered-Sentiment-Analyser-">Read the code</a></p></div>
+      <ul class="facts"><li><b>11 kinds</b> of complaint, drawn from local services</li><li><b>Deployed</b> to Azure on every push</li><li><b>Built alone,</b> from collector to interface</li></ul>
+    </header>
+    <figure class="shot"><img src="assets/sentitrack.webp" width="2040" height="1275" alt="SentiTrack dashboard with total, positive and negative mention counts, a brand health score and a weekly sentiment chart" loading="lazy"><figcaption class="stack">The dashboard with its built-in sample data</figcaption></figure>
+    <details>
+      <summary>Read the full story</summary>
+      <div class="story">
+        <section><h4>The problem</h4><p>General sentiment tools don’t know what a failed USSD transfer or a debit without a reversal means to the person posting about it.</p></section>
+        <section><h4>The limits</h4><p>X’s official data access is expensive, pages load slowly, and nobody waits minutes for a dashboard.</p></section>
+        <section><h4>What I did</h4><ul><li>Wrote a browser-based collector that gathers posts once and feeds every view from that single pass.</li><li>Defined 11 complaint categories for banking, telecoms, delivery and retail.</li><li>Added competitor comparison and a written diagnosis of the main issues.</li><li>Stored results in PostgreSQL so repeat searches come back quickly.</li></ul></section>
+        <section><h4>Where it stands</h4><p>Live, with a guest mode. If X blocks collection, the app falls back to generated example posts.</p></section>
+      </div>
+    </details>
+  </article>
 </section>
 
 <section class="band data" id="rates">
@@ -123,16 +189,28 @@
 <section class="band approach" id="approach">
   <h2>How I work</h2>
   <ul>
-    <li><h3>Look behind the page first</h3><p>The Central Bank’s site loads its rates from an endpoint, so I read that instead of scraping the page.</p></li>
+    <li><h3>Code guards the door, not the model</h3><p>A prompt can ask a model to behave. Ordinary code decides what it’s allowed to fetch.</p></li>
+    <li><h3>“I don’t know” is a good answer</h3><p>When a search finds nothing, the assistant says so instead of making something up.</p></li>
+    <li><h3>Private words stay private</h3><p>I trace how an answer was made without keeping what was asked in the logs.</p></li>
     <li><h3>Use rules when rules will do</h3><p>Profile search understands plain English with a small parser. It needs no language model.</p></li>
-    <li><h3>Save as you go</h3><p>The X collector writes each post to a spreadsheet as it scrolls, so a crash doesn’t mean starting again.</p></li>
-    <li><h3>Test on data the model hasn’t seen</h3><p>The churn score comes from customers kept out of training.</p></li>
   </ul>
+</section>
+
+<section class="band months">
+  <h2>July to December 2026</h2>
+  <ol>
+    <li><h3>July</h3><p>HCMatrix starts remembering the conversation.</p></li>
+    <li><h3>August</h3><p>HCMatrix gets role-based access, caching and guardrails.</p></li>
+    <li><h3>September</h3><p>X collector released. HCMatrix declines off-topic questions.</p></li>
+    <li><h3>October</h3><p>SentiTrack rebuilt and deployed to Azure.</p></li>
+    <li><h3>November</h3><p>Atlas connects to live account data and masks stored chats.</p></li>
+    <li><h3>December</h3><p>Atlas cites the speaker and the meeting.</p></li>
+  </ol>
 </section>
 
 <section class="band contact" id="contact">
   <h2>Tell me what you’re building</h2>
-  <p class="lede">If the data you need is hard to get or hard to read, I’d like to hear about it.</p>
+  <p class="lede">If people need answers from data that not everyone should see, I’d like to hear about it.</p>
   <p class="actions"><a class="btn" href="mailto:akanbiquadritimi@gmail.com">akanbiquadritimi@gmail.com</a><button class="btn quiet" id="copy" type="button">Copy address</button></p>
 </section>
 </main>

@@ -14,7 +14,7 @@ python -m http.server 8000
 
 - `index.html`: all the text and project entries
 - `styles.css`: colours are the variables at the top
-- `script.js`: the mobile menu, section highlighting and the copy button
+- `script.js`: the staff file demo in the HCMatrix case study, the mobile menu and the copy button
 - `assets/cloth/`: the adire-style pictures, one per project
 - `assets/`: the font and the SentiTrack screenshot
 
